@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleOrderBookApp", "SimpleOrderBookApp\SimpleOrderBookApp.csproj", "{8E39B164-B73E-4000-AD32-FE0B5268100C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tests", "Tests\Tests.csproj", "{3A821F92-A04C-4C7E-ADE6-A26A1F8EA2DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8E39B164-B73E-4000-AD32-FE0B5268100C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E39B164-B73E-4000-AD32-FE0B5268100C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E39B164-B73E-4000-AD32-FE0B5268100C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E39B164-B73E-4000-AD32-FE0B5268100C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A821F92-A04C-4C7E-ADE6-A26A1F8EA2DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A821F92-A04C-4C7E-ADE6-A26A1F8EA2DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A821F92-A04C-4C7E-ADE6-A26A1F8EA2DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A821F92-A04C-4C7E-ADE6-A26A1F8EA2DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
